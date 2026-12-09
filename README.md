@@ -1,0 +1,1 @@
+Our goal is to design ARA-1 as a **modular, multi-provider, autonomous financial research platform**, using LangGraph for orchestration, Python for deterministic financial operations, Chroma for long-term memory and Streamlit for the user interface.
